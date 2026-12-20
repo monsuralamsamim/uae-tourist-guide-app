@@ -1,0 +1,14 @@
+{
+  "name": "uae-tourist-guide-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UAE Tourist Guide - museums and hotels across the seven Emirates (Android via Capacitor)",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3"
+  }
+}
